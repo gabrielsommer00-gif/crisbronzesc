@@ -1,0 +1,6 @@
+{
+  "name": "Cris Bronze — Bronzeamento e Boutique Feminina",
+  "description": "Site oficial da Cris Bronze em São Caetano do Sul. Bronzeamento personalizado, bronzeamento a jato, rituais de autocuidado e boutique feminina.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
